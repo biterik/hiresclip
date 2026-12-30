@@ -1,12 +1,12 @@
 # biterik/hiresclip — repo vitals
 
 ![stars](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fhiresclip%2Fvitals%2Fbadge%2Fstars.json) ![views/week](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbiterik%2Fhiresclip%2Fvitals%2Fbadge%2Fviews-week.json) 
-_Updated 2026-12-29T11:01:34Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
+_Updated 2026-12-30T10:48:22Z (UTC) · machine-readable: [VITALS.json](VITALS.json) · full history: [history.ndjson](history.ndjson) · daily snapshots: [snapshots/](snapshots/)_
 
 | | |
 |---|---|
 | Repository created | 2026-09-04 |
-| Tracked by repo-vitals since | 2026-08-22 (130 days)³ |
+| Tracked by repo-vitals since | 2026-08-22 (131 days)³ |
 
 
 ## Summary
@@ -15,7 +15,7 @@ _Updated 2026-12-29T11:01:34Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 |---|---:|---:|---:|
 | Views | 1 | 3 | 16 |
 | Unique visitors¹ | 1 | 3 | 6 |
-| Clones | 230 | 720 | 942 |
+| Clones | 219 | 702 | 945 |
 | Stars gained | 0 | 0 | 0 |
 | Release downloads gained | 0 | 0 | 0 |
 
@@ -23,14 +23,14 @@ _Updated 2026-12-29T11:01:34Z (UTC) · machine-readable: [VITALS.json](VITALS.js
 
 ## Since tracking began
 
-Everything recorded so far, from 2026-08-22 (130 days) — the total, and the same total expressed as an average rate.
+Everything recorded so far, from 2026-08-22 (131 days) — the total, and the same total expressed as an average rate.
 
 | Metric | Total | Average / 30 d |
 |---|---:|---:|
 | Views | 16 | 3.7 |
 | Unique visitors¹ | 6 | 1.4 |
-| Clones | 942 | 217.4 |
-| Unique cloners¹ | 624 | 144.0 |
+| Clones | 945 | 216.4 |
+| Unique cloners¹ | 626 | 143.4 |
 | Stars gained | 0 | 0.0 |
 | Release downloads gained | 0 | 0.0 |
 
@@ -39,14 +39,14 @@ Averages are the total divided by days tracked, times 30 — not a projection.
 ## Trends — last 30 days
 
 ```
-views  ▁▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁·  (1 total)
-clones ▆▁▅▃▁▆▆▂▁▇▁▅█▂▁▁▆▆▃▆▁▅▂▁▆▂▂▇▆·  (230 total)
+views  ▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁·  (1 total)
+clones ▁▅▃▁▆▆▂▁▇▁▅█▂▁▁▆▆▃▆▁▅▂▁▆▂▂▇▆▂·  (219 total)
 ```
 
 ('·' = day without data)
 
 Stars: **0** (+0 in 30 d, +0 in 7 d)
-**Conversion funnel (30 d):** 1 unique visitors → 156 unique cloners → 0 stars gained → 0 downloads gained
+**Conversion funnel (30 d):** 1 unique visitors → 149 unique cloners → 0 stars gained → 0 downloads gained
 
 
 ## Releases
@@ -79,7 +79,7 @@ Interactive dashboard: [index.html](index.html) on this branch (raw URLs don't
 render HTML — view it via GitHub Pages on the vitals branch, the repo-vitals
 hub, or locally: `git clone -b vitals … && python -m http.server`).
 A copy of this report named with the repo and today's date lives at
-[reports/biterik-hiresclip-2026-12-29.md](reports/biterik-hiresclip-2026-12-29.md)
+[reports/biterik-hiresclip-2026-12-30.md](reports/biterik-hiresclip-2026-12-30.md)
 — safe to download standalone.
 
 <sub>[repo-vitals](https://github.com/biterik/repo-vitals) by Erik Bitzek —
